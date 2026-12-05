@@ -155,7 +155,28 @@ The analysis was guided by the following business questions:
   - Total Rejected Quantity **$19.5M**
   - **SUP-100971** with the highest rejection rate
     
-     
+# Recommendation 
+
+The management should prioritize three connected areas of improvement:** delivery reliability, inventory availability, and supplier quality.**
+
+Improving supplier performance and addressing problematic transportation lanes can help reduce delivery delays and incomplete orders. Strengthening inventory planning can help reduce stockouts, particularly in Apparel and during months with higher stockout rates. Improving supplier quality can also reduce defects and support more consistent order fulfilment.
+
+At the same time, freight and holding costs should be monitored to ensure that operational improvements are achieved without unnecessary increases in expenditure.
+
+The company's success should ultimately be measured not only by how much it spends, but by how reliably it delivers, how effectively it fulfils orders, how well it manages inventory, and how consistently it maintains product quality.
+
+# Conclusion
+
+This project demonstrates how data analytics can transform supply chain operational data into meaningful business insights.
+
+The three Power BI dashboard pages provide management with visibility into delivery performance, supplier reliability, transportation efficiency, inventory availability, product quality, and logistics expenditure.
+
+The findings identify specific suppliers, lanes, product categories, warehouse regions, and operational periods that require further investigation.
+
+By acting on these findings, the company can develop a more reliable, responsive, and cost-conscious supply chain while improving its ability to meet customer delivery and fulfilment expectations.
+
+# Author 
+Ajibade Segun Ezekiel | E-Commerce Analyst | Business Intelligence | 
       
 
 
