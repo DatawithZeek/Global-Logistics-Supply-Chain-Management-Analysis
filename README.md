@@ -176,7 +176,7 @@ The findings identify specific suppliers, lanes, product categories, warehouse r
 By acting on these findings, the company can develop a more reliable, responsive, and cost-conscious supply chain while improving its ability to meet customer delivery and fulfilment expectations.
 
 # Author 
-Ajibade Segun Ezekiel | E-Commerce Analyst | BI Analyst |
+Ajibade Segun Ezekiel | E-Commerce Analyst & BI Analyst |
       
 
 
